@@ -133,3 +133,5 @@ python -m unittest discover -s tests -v
 
 ### Login Page
 ![Sentinel Login Page](screenshots/login.png)
+### Main Dashboard
+![Sentinel Dashboard](screenshots/dashboard.png)
