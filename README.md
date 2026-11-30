@@ -85,7 +85,7 @@ After reviewing `data/prepared/pretransaction/audit.json` and confirming the sch
 python -m src.pretransaction.model --prepared data/prepared/pretransaction --models models --reports reports/pretransaction
 ```
 
-This compares class-weighted Logistic Regression and Random Forest using validation PR-AUC, calibrates probabilities and selects a threshold on validation only, then evaluates the selected candidate once on the later test partition. It writes `models/pretransaction_risk_v1.joblib`, `reports/pretransaction/evaluation_v1.json`, and validation/test prediction CSVs. The report keeps ML fraud probability separate from a 0–100 behavioral anomaly heuristic; that heuristic is not a probability and is unavailable for users with fewer than five prior transactions. The Sparkov data is synthetic, so these results are educational and are not real-world payment validation. The existing PCA-based model, reports, and Flask interface are not changed by this command.
+This compares class-weighted Logistic Regression and Random Forest using validation PR-AUC, calibrates probabilities and selects a threshold on validation only, then evaluates the selected candidate once on the later test partition. It writes `models/pretransaction_risk_v1.joblib`, `reports/pretransaction/evaluation_v1.json`, and validation/test prediction CSVs. The report keeps ML fraud probability separate from a 0ï¿½100 behavioral anomaly heuristic; that heuristic is not a probability and is unavailable for users with fewer than five prior transactions. The Sparkov data is synthetic, so these results are educational and are not real-world payment validation. The existing PCA-based model, reports, and Flask interface are not changed by this command.
 
 ## Pre-transaction risk assessment
 
@@ -129,3 +129,7 @@ Run all regression and authentication tests with:
 ```powershell
 python -m unittest discover -s tests -v
 ```
+## Application Screenshots
+
+### Login Page
+![Sentinel Login Page](screenshots/login.png)
